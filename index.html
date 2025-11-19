@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Cajas</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<main class="container">
+
+    <!-- Controles de entrada -->
+    <section class="controls">
+        <div class="input-group">
+            <label for="tamano">Tamaño (n×n)</label>
+            <input type="number" id="tamano" value="10" min="1" max="30" aria-label="Tamaño de la matriz">
+        </div>
+
+        <div class="input-group">
+            <label for="Cajas">Cajas</label>
+            <input type="number" id="Cajas" value="3" min="1" max="30" aria-label="Divisor de cajas">
+        </div>
+
+        <div class="input-group">
+            <label for="seconds">Seconds</label>
+            <input type="number" id="seconds" value="5" min="1" max="60" aria-label="Segundos para resetear la matriz">
+        </div>
+
+        <button id="generate" class="btn">Generar Matriz</button>
+    </section>
+
+    <!-- Puntuación -->
+    <section class="score-box">
+        <p>Aciertos: <span id="aciertos">0</span></p>
+        <p>Errores: <span id="errores">0</span></p>
+        <p id="mensaje-error" class="msg-error" role="alert"></p>
+    </section>
+
+    <!-- Contenedor de la matriz -->
+    <section id="matrix-container" class="matrix-grid" aria-label="Matriz de cajas"></section>
+
+</main>
+</body>
+</html>
+
+
+

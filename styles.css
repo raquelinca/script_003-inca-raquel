@@ -1,0 +1,70 @@
+.container {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffffa9;
+    padding: 20px;
+}
+
+/* Controles */
+.controls {
+    background-color: #f7eeeeec;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.input-group input { padding: 8px; }
+
+.score-box {
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.msg-error {
+    color: red;
+    font-weight: bold;
+    height: 20px;
+}
+
+/* Matriz */
+.matrix-grid {
+    display: grid;
+    gap: 5px;
+    margin-top: 20px;
+}
+
+/* Filas y celdas */
+.row {
+    display: flex;
+    gap: 5px;
+}
+
+.cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border: 1px solid #888;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+    user-select: none;
+}
+
+/* Colores iniciales según tipo */
+.fizz { background-color: #e0c0ff; }      /* morado */
+.buzz { background-color: #c0ffc0; }      /* verde */
+.fizzbuzz { background-color: #ffc0c0; }  /* rojo */
+
+/* Hover */
+.fizz:hover { background-color: #d1aaff; transform: translateY(-3px); }
+.buzz:hover { background-color: #aaffaa; transform: translateY(-3px); }
+.fizzbuzz:hover { background-color: #ffaaaa; transform: translateY(-3px); }
